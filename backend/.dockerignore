@@ -8,3 +8,17 @@ ENV/
 .idea/
 .vscode/
 *.log
+.git/
+.gitignore
+.github/
+.DS_Store
+test_*.py
+*.db
+*.pyc
+.pytest_cache/
+.mypy_cache/
+*.egg-info/
+build/
+dist/
+.coverage
+.hypothesis/
